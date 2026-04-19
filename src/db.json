@@ -1,0 +1,13 @@
+{
+    "users": [],
+    "clientes": [],
+    "casos": [
+        {
+            "id": 1,
+            "titulo": "Divorcio",
+            "descripcion": "Proceso legal",
+            "clienteId": 1,
+            "userId": 1
+        }
+    ]
+}

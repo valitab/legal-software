@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "email": "test@mail.com",
+      "password": "$2a$10$neX.sUOUl/tgB5ajXCoW1eG273ggAFLHNpED5ibiiUMaesvBFQA4e",
+      "id": 1
+    },
+    {
+      "email": "test1@mail.com",
+      "password": "$2a$10$MKLUq3NUABiQ3qsr1fT/YO3meZvYHUVK0e9Ok1wtxo3HMDgKHQ0dS",
+      "id": 2
+    },
+    {
+      "email": "prueba@mail.com",
+      "password": "$2a$10$k8kYnyeRMVEQHJ2CO7yiV.cflrfI8KwwLKvIOEYkTjulOP54BOx3q",
+      "id": 3
+    },
+    {
+      "email": "test2@mail.com",
+      "password": "$2a$10$wBH5FmOOgTF.PwJppkFvTudyb5y.hSbrxOOagsstg4u7FaSmtm4Dq",
+      "id": 4
+    }
+  ],
+  "clientes": [
+    {
+      "nombre": "Alvaro Bermudez",
+      "userId": 1,
+      "id": 1
+    },
+    {
+      "nombre": "Valeria Burgos",
+      "userId": 1,
+      "id": 2
+    },
+    {
+      "nombre": "Rosa Perez",
+      "userId": 1,
+      "id": 4
+    },
+    {
+      "nombre": "Rosa Mendez",
+      "userId": 1,
+      "id": 5
+    }
+  ],
+  "casos": [
+    {
+      "titulo": "Herencia",
+      "descripcion": "Declaratoria de Herederos",
+      "clienteId": 1,
+      "userId": 1,
+      "id": 2
+    },
+    {
+      "clienteId": 1,
+      "titulo": "Laboral",
+      "descripcion": "Solicitud de Derechos Laborales",
+      "userId": 1,
+      "id": 3
+    },
+    {
+      "clienteId": 2,
+      "titulo": "Amparo",
+      "descripcion": "Solicitud de revision de resolucion",
+      "userId": 1,
+      "id": 4
+    },
+    {
+      "clienteId": 4,
+      "titulo": "Divorcio",
+      "descripcion": "Tramite de divorcio y conciliacion",
+      "userId": 1,
+      "id": 5
+    }
+  ]
+}
